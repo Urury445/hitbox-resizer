@@ -114,7 +114,7 @@ public final class HitboxConfig {
     }
 
     private static String groupKey(EntityType<?> t) {
-        if (t == EntityType.PLAYER) return PLAYERS;
+         if (t == EntityType.PLAYER) return PLAYERS;
         return switch (t.getCategory().name()) {
             case "MONSTER" -> HOSTILE;
             case "MISC" -> null;
