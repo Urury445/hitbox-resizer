@@ -114,7 +114,7 @@ public final class HitboxConfig {
     }
 
     private static String groupKey(EntityType<?> t) {
-         if (t == EntityType.PLAYER) return PLAYERS;
+         if ("minecraft:player".equals(BuiltInRegistries.ENTITY_TYPE.getKey(t).toString())) return PLAYERS;
         return switch (t.getCategory().name()) {
             case "MONSTER" -> HOSTILE;
             case "MISC" -> null;
