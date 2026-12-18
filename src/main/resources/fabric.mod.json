@@ -8,7 +8,8 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["ru.example.hitbox.HitboxMod"]
+    "main": ["ru.example.hitbox.HitboxMod"],
+    "modmenu": ["ru.example.hitbox.client.HitboxModMenu"]
   },
   "mixins": ["hitbox_resizer.mixins.json"],
   "depends": {
@@ -16,5 +17,9 @@
     "minecraft": "~26.3",
     "java": ">=25",
     "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
   }
 }
